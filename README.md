@@ -100,7 +100,7 @@ O campo deve aceitar e apresentar corretamente os caracteres acentuados, incluin
 
 Ao digitar palavras com til e circunflexo, os acentos aparecem como caracteres isolados (~ e ^) em vez de se combinarem com a vogal. Ex.: o campo exibe "voc~^, av~".
 
-**Observação:** Projeto independente de estudo, sem acesso à equipe de desenvolvimento para confirmar comportamentos esperados. Testes Mobile realizados apenas em emulador Android, sem dispositivo real.
+**Observação:** Projeto independente de estudo, sem acesso à equipe de desenvolvimento para confirmar comportamentos esperados. Testes Mobile realizados apenas em emulador Android, com digitação pelo teclado físico do notebook. Não foi verificado com o teclado virtual nem em dispositivo real.
 
 
 **Ambiente de Teste:**
