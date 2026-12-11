@@ -135,12 +135,14 @@ Após consolidar os dados das execuções e os defeitos registrados, analisei os
 | TCs aprovados | **519 (88,9%)** |
 | TCs reprovados | **65 (11,1%)** |
 
-**Teste de Fumaça**
+**Smoke Testing**
 | Indicador | Resultado |
 |---|---:|
 | TCs executados | **31** |
 | TCs aprovados | **31 (100%)** |
 | TCs reprovados | **0 (0%)** |
+
+> Subconjunto dos casos de teste da regressão Web.
 
 - Smoke Testing: 100% de aprovação.
 - Regressão: aproximadamente 89% de aprovação.
@@ -161,7 +163,9 @@ Após consolidar os dados das execuções e os defeitos registrados, analisei os
 - **591 casos de teste executados** nos ambientes Web e Mobile (584 Web + 7 Mobile).
 - **525 casos de teste aprovados** (519 Web + 6 Mobile).
 - **66 casos de teste reprovados** (65 Web + 1 Mobile).
-- **66 defeitos identificados e registrados no Jira** (65 Web + 1 Mobile)..
+- **66 defeitos identificados e registrados no Jira** (65 Web + 1 Mobile).
+
+> **Nota:** o Smoke Testing (31 casos) reutiliza casos já incluídos nos 584 da suíte Web, executados como uma rodada rápida antes da regressão completa.
 
 ### Principais Problemas Identificados
 
@@ -200,5 +204,5 @@ Os arquivos abaixo disponibilizam os casos de teste elaborados e os registros da
 ### 🔍 2. Histórico de Execuções (Test Runs)
 
 - 🧪 **[Test Run 1: Smoke Test - Web (100% aprovados)](test_run_1__smoke_test___web.csv)**
-- 🧪 **[Test Run 2: Regressão Completa - Web (89% aprovados)](test_run_2__full_regression___web.csv)**
-- 📱 **[Test Run 4: Execução Completa - Mobile MVP (88% aprovados)](test_run_4__full_execution___mobile_mvp.csv)**
+- 🧪 **[Test Run 2: Regressão Completa - Web (88,9% aprovados)](test_run_2__full_regression___web.csv)**
+- 📱 **[Test Run 3: Execução Completa - Mobile MVP (85,7% aprovados)](test_run_4__full_execution___mobile_mvp.csv)**
