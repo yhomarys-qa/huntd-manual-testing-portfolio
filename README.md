@@ -44,7 +44,7 @@ Durante as execuções, concentrei a investigação nos comportamentos que apres
 - Investiguei comportamentos inesperados, reproduzindo as falhas por meio de sequências de passos e condições específicas.
 - Comparei os resultados obtidos com os esperados para identificar divergências e compreender em quais situações ocorriam.
 - Registrei **66 defeitos no Jira**, sendo 65 identificados na plataforma Web e 1 no ambiente Mobile.
-- Documentei pré-condições, passos para reprodução, resultados esperados e obtidos, evidências e classificação de severidade e prioridade.
+- Documentei pré-condições, passos para reprodução, resultados esperados e obtidos, evidências e prioridade.
 - Estruturei os relatos para apresentar informações claras e permitir a reprodução dos problemas identificados.
 
 ### 🐛 Registro de Defeitos — Jira
@@ -105,10 +105,11 @@ O campo apresenta falhas ao combinar determinadas teclas mortas, como til e circ
 - Sistema Operacional: Android 14 (API 34)
 - Navegador: Google Chrome Mobile
 - Aplicativo: Mobile MVP
+- Teclado: Teclado virtual padrão do emulador Android, idioma Português (Brasil)
 
 **Prioridade:** Média
 
-**Evidência:** [Visualizar Screenshot/Vídeo](https://imgur.com/a/cZu96Ds)
+**Evidência:** [Visualizar Screenshot/Vídeo](https://imgur.com/a/cZu96Ds) 
 
 ---
 
@@ -160,7 +161,7 @@ Após consolidar os dados das execuções e os defeitos registrados, analisei os
 
 ### Indicadores Gerais do Projeto
 
-- **591 casos de teste executados** nos ambientes Web e Mobile (584 Web + 7 Mobile).
+- **591 casos de teste únicos** nos ambientes Web e Mobile (584 Web + 7 Mobile).
 - **525 casos de teste aprovados** (519 Web + 6 Mobile).
 - **66 casos de teste reprovados** (65 Web + 1 Mobile).
 - **66 defeitos identificados e registrados no Jira** (65 Web + 1 Mobile).
@@ -205,4 +206,4 @@ Os arquivos abaixo disponibilizam os casos de teste elaborados e os registros da
 
 - 🧪 **[Test Run 1: Smoke Test - Web (100% aprovados)](test_run_1__smoke_test___web.csv)**
 - 🧪 **[Test Run 2: Regressão Completa - Web (88,9% aprovados)](test_run_2__full_regression___web.csv)**
-- 📱 **[Test Run 3: Execução Completa - Mobile MVP (85,7% aprovados)](test_run_4__full_execution___mobile_mvp.csv)**
+- 📱 **[Test Run 3: Execução Completa - Mobile MVP (85,7% aprovados)](test_run_3__full_execution___mobile_mvp.csv)**
