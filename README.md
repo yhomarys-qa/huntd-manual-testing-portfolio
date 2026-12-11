@@ -88,8 +88,8 @@ O sistema aceita a senha de 2 caracteres e processa o formulário sem apresentar
 2. O usuário acessou a funcionalidade de comunicação e abriu uma conversa ativa.
 
 **Passos para Reprodução:**
-1. Tocar no campo de entrada da conversa para abrir o teclado do dispositivo.
-2. Digitar palavras que contenham vogais acentuadas, como "não", "você" e "avô".
+1. Clicar no campo de entrada da conversa.
+2. Digitar, com o teclado físico (layout português), palavras que contenham vogais acentuadas, como "não", "você" e "avô".
 3. Observar os caracteres apresentados no campo de entrada.
 
 **Resultado Esperado:**
@@ -98,14 +98,17 @@ O campo deve aceitar e apresentar corretamente os caracteres acentuados, incluin
 
 **Resultado Obtido:**
 
-O campo apresenta falhas ao combinar determinadas teclas mortas, como til e circunflexo, com as vogais. Isso impede a digitação correta de palavras como "avô", "você" e "mão".
+Ao digitar palavras com til e circunflexo, os acentos aparecem como caracteres isolados (~ e ^) em vez de se combinarem com a vogal. Ex.: o campo exibe "voc~^, av~".
+
+**Observação:** Projeto independente de estudo, sem acesso à equipe de desenvolvimento para confirmar comportamentos esperados. Testes Mobile realizados apenas em emulador Android, sem dispositivo real.
+
 
 **Ambiente de Teste:**
 - Dispositivo: Emulador Android (Medium Phone)
 - Sistema Operacional: Android 14 (API 34)
 - Navegador: Google Chrome Mobile
 - Aplicativo: Mobile MVP
-- Teclado: Teclado virtual padrão do emulador Android, idioma Português (Brasil)
+- Teclado: Teclado físico do notebook (layout português), digitando no emulador
 
 **Prioridade:** Média
 
