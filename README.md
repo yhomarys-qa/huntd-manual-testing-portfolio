@@ -54,10 +54,12 @@ Durante as validações, foram identificados e registrados defeitos no Jira. Aba
 #### 🌐 WEB — BUG-001: Campo de senha aceita 2 caracteres em vez do mínimo de 8
 
 **Pré-condições:**
+
 1. O usuário está na página de cadastro ou configuração de senha da HUNTD Web.
 2. Não existe uma sessão ativa na aba atual do navegador.
 
 **Passos para Reprodução:**
+
 1. Clicar no campo "New Password".
 2. Inserir uma senha com apenas 2 caracteres (ex.: `12`).
 3. Clicar no botão de envio ou em "Save/Create".
@@ -71,6 +73,7 @@ O sistema deve rejeitar a entrada e apresentar uma mensagem informando que a sen
 O sistema aceita a senha de 2 caracteres e processa o formulário sem apresentar qualquer aviso de validação.
 
 **Ambiente de Teste:**
+
 - Sistema Operacional: Windows 11 Home
 - Navegador: Google Chrome
 - Resolução: 1920x1080
@@ -81,13 +84,15 @@ O sistema aceita a senha de 2 caracteres e processa o formulário sem apresentar
 
 ---
 
-#### 📱 MOBILE — BUG-MOB-001: Campo de comunicação não aceita corretamente caracteres acentuados
+#### 📱 MOBILE — BUG-MOB-001: Campo de comunicação exibe til e circunflexo como caracteres isolados
 
 **Pré-condições:**
+
 1. O ambiente Mobile MVP está acessível.
 2. O usuário acessou a funcionalidade de comunicação e abriu uma conversa ativa.
 
 **Passos para Reprodução:**
+
 1. Clicar no campo de entrada da conversa.
 2. Digitar, com o teclado físico (layout português), palavras que contenham vogais acentuadas, como "não", "você" e "avô".
 3. Observar os caracteres apresentados no campo de entrada.
@@ -102,8 +107,8 @@ Ao digitar palavras com til e circunflexo, os acentos aparecem como caracteres i
 
 **Observação:** Projeto independente de estudo, sem acesso à equipe de desenvolvimento para confirmar comportamentos esperados. Testes Mobile realizados apenas em emulador Android, com digitação pelo teclado físico do notebook. Não foi verificado com o teclado virtual nem em dispositivo real.
 
-
 **Ambiente de Teste:**
+
 - Dispositivo: Emulador Android (Medium Phone)
 - Sistema Operacional: Android 14 (API 34)
 - Navegador: Google Chrome Mobile
@@ -140,6 +145,7 @@ Após consolidar os dados das execuções e os defeitos registrados, analisei os
 | TCs reprovados | **65 (11,1%)** |
 
 **Smoke Testing**
+
 | Indicador | Resultado |
 |---|---:|
 | TCs executados | **31** |
@@ -173,10 +179,10 @@ Após consolidar os dados das execuções e os defeitos registrados, analisei os
 
 ### Principais Problemas Identificados
 
-Durante as validações, foram identificadas inconsistências que poderiam comprometer aspectos importantes da utilização da plataforma, incluindo:
+Durante as validações, foram identificadas inconsistências relevantes, incluindo:
 
 - Falha na validação da senha, permitindo o cadastro de valores inferiores ao mínimo estabelecido.
-- Falha no campo de comunicação Mobile ao processar determinados caracteres acentuados.
+- Comportamento inesperado no campo de comunicação Mobile com teclas mortas (til e circunflexo), observado em emulador.
 
 Os resultados também demonstraram que, embora o Smoke Testing Web tenha apresentado 100% de aprovação, a execução mais abrangente de regressão revelou outras inconsistências funcionais que exigiam atenção.
 
